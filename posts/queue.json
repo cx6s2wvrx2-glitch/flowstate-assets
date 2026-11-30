@@ -1397,7 +1397,7 @@
   {
     "id": "imag-32-079",
     "format": "image",
-    "status": "pending",
+    "status": "publishing",
     "scheduled_at": "2026-11-05T15:00:00Z",
     "platforms": [
       "instagram"

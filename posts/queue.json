@@ -1778,7 +1778,7 @@
   {
     "id": "imag-43-101",
     "format": "image",
-    "status": "pending",
+    "status": "publishing",
     "scheduled_at": "2026-11-16T15:00:00Z",
     "platforms": [
       "instagram"

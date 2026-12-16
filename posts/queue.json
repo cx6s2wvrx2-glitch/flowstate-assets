@@ -1812,7 +1812,7 @@
   {
     "id": "imag-44-103",
     "format": "image",
-    "status": "pending",
+    "status": "publishing",
     "scheduled_at": "2026-11-17T15:00:00Z",
     "platforms": [
       "instagram"

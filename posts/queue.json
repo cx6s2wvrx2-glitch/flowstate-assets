@@ -1933,7 +1933,7 @@
   {
     "id": "caro-48-110",
     "format": "carousel",
-    "status": "publishing",
+    "status": "failed",
     "scheduled_at": "2026-11-21T07:00:00Z",
     "platforms": [
       "instagram"
@@ -1946,7 +1946,8 @@
       "https://raw.githubusercontent.com/cx6s2wvrx2-glitch/flowstate-assets/main/c48_4.png",
       "https://raw.githubusercontent.com/cx6s2wvrx2-glitch/flowstate-assets/main/c48_5.png"
     ],
-    "caption": "Το εύκολο κολύμπι έχει σημαντικό ρόλο στην αερόβια βάση, στην τεχνική και στην αποκατάσταση. Δεν αρκεί όμως μόνο του για να σε προετοιμάσει για την ταχύτητα, την αίσθηση και τις απαιτήσεις ενός αγώνα. Η προπόνηση χρειάζεται και στοχευμένες δόσεις race pace ή υψηλότερης έντασης, ανάλογα με την απόσταση και την περίοδο."
+    "caption": "Το εύκολο κολύμπι έχει σημαντικό ρόλο στην αερόβια βάση, στην τεχνική και στην αποκατάσταση. Δεν αρκεί όμως μόνο του για να σε προετοιμάσει για την ταχύτητα, την αίσθηση και τις απαιτήσεις ενός αγώνα. Η προπόνηση χρειάζεται και στοχευμένες δόσεις race pace ή υψηλότερης έντασης, ανάλογα με την απόσταση και την περίοδο.",
+    "error": "500 {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"code\":2,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"A3J89AADW9Qt95Zy5LQo9Rq\"}}"
   },
   {
     "id": "imag-48-111",

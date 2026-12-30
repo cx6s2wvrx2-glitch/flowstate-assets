@@ -2092,7 +2092,7 @@
   {
     "id": "imag-52-119",
     "format": "image",
-    "status": "pending",
+    "status": "publishing",
     "scheduled_at": "2026-11-25T15:00:00Z",
     "platforms": [
       "instagram"

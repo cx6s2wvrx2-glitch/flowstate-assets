@@ -2127,7 +2127,7 @@
   {
     "id": "imag-53-121",
     "format": "image",
-    "status": "pending",
+    "status": "publishing",
     "scheduled_at": "2026-11-26T15:00:00Z",
     "platforms": [
       "instagram"
